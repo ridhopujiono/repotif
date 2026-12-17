@@ -1,0 +1,13 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+!.env.prod.example
+bin/
+storage/
+web/node_modules/
+web/dist/
+*.md
+.golangci.yml
+docker-compose*.yml

@@ -1,0 +1,19 @@
+DROP TABLE IF EXISTS bookmarks;
+DROP TABLE IF EXISTS downloads;
+DROP TABLE IF EXISTS theses;
+DROP TABLE IF EXISTS journals;
+DROP TABLE IF EXISTS library_items;
+DROP TABLE IF EXISTS announcements;
+DROP TABLE IF EXISTS refresh_tokens;
+DROP TABLE IF EXISTS users;
+DROP TABLE IF EXISTS courses;
+DROP TABLE IF EXISTS prodi;
+
+DROP TYPE IF EXISTS catalog_resource_type;
+DROP TYPE IF EXISTS download_category;
+DROP TYPE IF EXISTS journal_type;
+DROP TYPE IF EXISTS library_item_type;
+DROP TYPE IF EXISTS user_role;
+
+DROP EXTENSION IF EXISTS pg_trgm;
+DROP EXTENSION IF EXISTS pgcrypto;
